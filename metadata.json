@@ -1,0 +1,7 @@
+{
+  "name": "JPG to TIFF Pro Converter",
+  "description": "A high-performance, professional online image converter specializing in JPG to TIFF conversion with batch processing, privacy-first client-side handling, and AI-powered image insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
